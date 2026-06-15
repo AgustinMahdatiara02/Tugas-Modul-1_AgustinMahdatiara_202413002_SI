@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Mahasiswa Baru</title>
+
+    <style>
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body style="background-color:#f0f8ff; margin:20px; font-family:Arial;">
+
+    <!-- Logo Kampus -->
+    <center>
+        <img src="https://assets.siakadcloud.com/uploads/stitekbontang/logoaplikasi/1408.jpg" alt="Logo Kampus" width="120">
+    </center>
+
+    <!-- Judul Halaman -->
+    <h1 align="center">Formulir Pendaftaran Mahasiswa Baru</h1>
+
+    <form action="#" method="post">
+
+        <!-- Data Pribadi -->
+        <fieldset>
+            <legend><b>Data Pribadi</b></legend>
+
+            <label for="nama">Nama Lengkap :</label><br>
+            <input type="text" id="nama" name="nama"
+                placeholder="Masukkan nama lengkap"
+                required><br><br>
+
+            <label for="email">Email :</label><br>
+            <input type="email" id="email" name="email"
+                placeholder="contoh@email.com"
+                required><br><br>
+
+            <label>Jenis Kelamin :</label><br>
+
+            <input type="radio" id="pria" name="jk" value="Pria" required>
+            <label for="pria">Pria</label>
+
+            <input type="radio" id="wanita" name="jk" value="Wanita">
+            <label for="wanita">Wanita</label>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Data Hobi -->
+        <fieldset>
+            <legend><b>Hobi</b></legend>
+
+            <input type="checkbox" id="membaca" name="hobi[]" value="Membaca">
+            <label for="membaca">Membaca</label><br>
+
+            <input type="checkbox" id="olahraga" name="hobi[]" value="Olahraga">
+            <label for="olahraga">Olahraga</label><br>
+
+            <input type="checkbox" id="musik" name="hobi[]" value="Musik">
+            <label for="musik">Musik</label><br>
+
+            <input type="checkbox" id="gaming" name="hobi[]" value="Gaming">
+            <label for="gaming">Gaming</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Data Jurusan -->
+        <fieldset>
+            <legend><b>Pilihan Jurusan</b></legend>
+
+            <label for="jurusan">Pilih Jurusan :</label><br>
+
+            <select id="jurusan" name="jurusan" required>
+                <option value="">-- Pilih Jurusan --</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Teknik Elektro">Teknik Elektro</option>
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Bisnis Digital">Bisnis Digital</option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Alamat -->
+        <fieldset>
+            <legend><b>Alamat</b></legend>
+
+            <label for="alamat">Alamat Lengkap :</label><br>
+
+            <textarea id="alamat" name="alamat"
+                rows="4"
+                placeholder="Masukkan alamat lengkap Anda"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Tombol Kirim -->
+        <input type="submit" value="Daftar">
+
+    </form>
+
+    <hr>
+
+    <!-- Link Informasi Kampus -->
+    <p>
+        Informasi kampus dapat dilihat pada:
+        <a href="https://stitek.ac.id/" target="_blank">
+            Website STITEK Bontang
+        </a>
+    </p>
+
+</body>
+</html>
